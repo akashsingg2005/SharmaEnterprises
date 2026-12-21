@@ -5,7 +5,8 @@ export const COMPANY_EMAIL = 'sharmaenterprisesmuz12@gmail.com';
 export const OFFICE_ADDRESS = 'Repura, New Bypass, Muzaffarpur, Bihar, India';
 export const MAPS_EMBED_URL = 'https://maps.google.com/maps?q=26.1434219,85.3114484&z=17&output=embed';
 export const MAPS_DIRECTIONS_URL = 'https://www.google.com/maps/dir/?api=1&destination=26.1434219,85.3114484';
-export const MAPS_PLACE_URL = 'https://share.google/uBRU8kNRqX9hZWBbU';
+export const MAPS_PLACE_URL = 'https://maps.app.goo.gl/nK5nnGnsAsUmxkAw5?g_st=ac';
+export const GOOGLE_PROFILE_URL = 'https://share.google/uBRU8kNRqX9hZWBbU';
 export const INSTAGRAM_URL = 'https://www.instagram.com/sharmagroups0012/';
 
 /**

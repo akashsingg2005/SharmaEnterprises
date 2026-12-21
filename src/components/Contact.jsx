@@ -14,6 +14,7 @@ import {
   MAPS_EMBED_URL,
   MAPS_DIRECTIONS_URL,
   MAPS_PLACE_URL,
+  GOOGLE_PROFILE_URL,
   openWhatsApp,
 } from '../utils/whatsapp';
 
@@ -156,7 +157,7 @@ export default function Contact() {
                 </p>
                 <div className="flex flex-wrap items-center gap-2">
                   <a
-                    href={MAPS_PLACE_URL}
+                    href={GOOGLE_PROFILE_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl border border-[#0B2344]/20 px-4 py-2 text-sm font-semibold text-[#0B2344] hover:border-[#0B2344] transition-colors shrink-0"
@@ -165,13 +166,13 @@ export default function Contact() {
                     <span>Google Profile</span>
                   </a>
                   <a
-                    href={MAPS_DIRECTIONS_URL}
+                    href={MAPS_PLACE_URL}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="inline-flex min-h-[44px] items-center justify-center gap-2 rounded-xl bg-[#C89A32] px-4 py-2 text-sm font-semibold text-[#0B2344] hover:bg-[#d8ab43] transition-colors shrink-0"
                   >
                     <Navigation className="h-4 w-4 shrink-0" />
-                    <span>Get Directions</span>
+                    <span>Open in Maps</span>
                   </a>
                 </div>
               </div>
