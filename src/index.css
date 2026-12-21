@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-primary: #0B2344;
+  --color-navy-secondary: #142F55;
+  --color-gold-accent: #C89A32;
+  --color-surface-light: #F7F8FA;
+  --color-text-gray: #64748B;
+
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html,
+  body {
+    overflow-x: clip;
+    font-family: var(--font-sans);
+  }
+
+  /* Offset anchor scroll for sticky navbar */
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+}
